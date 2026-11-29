@@ -2,23 +2,22 @@
 <html lang="pt-BR" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Zetto’s Studio · Arquitetura &amp; Engenharia</title>
 <meta name="description" content="Zetto’s Studio: arquitetura e engenharia em Ponta Grossa, PR. Projeto, regularização, aprovação e obra.">
 <meta property="og:title" content="Zetto’s Studio · Arquitetura &amp; Engenharia">
 <meta property="og:description" content="Projeto, regularização, aprovação e obra, com o cuidado de duas gerações da família Tozetto.">
-<meta name="theme-color" content="#12100E">
+<meta name="theme-color" content="#0E0C0B">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/PinyonScript-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/styles.css">
 <script>try{var t=localStorage.getItem("zs-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
-<a class="skip" href="#inicio">Pular para o conteúdo</a>
+<a class="skip" href="#conceito">Pular para o conteúdo</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="golden" viewBox="-1 -1 163.8 102">
-    <g fill="none" vector-effect="non-scaling-stroke">
+    <g fill="none">
       <rect x="0" y="0" width="161.8" height="100" stroke-width="1" vector-effect="non-scaling-stroke"/>
       <path d="M100 0V100M100 61.8H161.8M123.6 61.8V100M100 76.4H123.6M114.6 61.8V76.4M114.6 70.8H123.6" stroke-width=".7" vector-effect="non-scaling-stroke"/>
       <path d="M0 100A100 100 0 0 1 100 0A61.8 61.8 0 0 1 161.8 61.8A38.2 38.2 0 0 1 123.6 100A23.6 23.6 0 0 1 100 76.4A14.6 14.6 0 0 1 114.6 61.8A9 9 0 0 1 123.6 70.8" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
@@ -26,126 +25,211 @@
   </symbol>
 </svg>
 
+<div class="loader" aria-hidden="true"><svg viewBox="-1 -1 163.8 102"><path d="M0 100A100 100 0 0 1 100 0A61.8 61.8 0 0 1 161.8 61.8A38.2 38.2 0 0 1 123.6 100A23.6 23.6 0 0 1 100 76.4A14.6 14.6 0 0 1 114.6 61.8A9 9 0 0 1 123.6 70.8" pathLength="1"/></svg></div>
 <div class="progress" aria-hidden="true"></div>
+
 <header class="top">
-  <div class="wrap">
-    <a class="brand" href="#inicio" aria-label="Zetto’s Studio, início">
-      <span><span class="name">Zetto’s</span><span class="sub">STUDIO</span></span>
-    </a>
-    <nav class="nav" aria-label="Seções">
-      <a href="#sobre">Sobre</a>
-      <a href="#servicos">Serviços</a>
-      <a href="#projetos">Projetos</a>
-      <a href="#processo">Processo</a>
-      <a href="#contato">Contato</a>
-    </nav>
+  <a class="brand" href="#topo" aria-label="Zetto’s Studio, início">
+    <svg class="brand-mark" viewBox="-1 -1 163.8 102" aria-hidden="true"><use href="#golden"/></svg>
+    <span class="brand-txt"><span class="name">Zetto’s</span><span class="sub">STUDIO</span></span>
+  </a>
+  <nav class="nav" aria-label="Seções">
+    <a href="#conceito">Conceito</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#processo">Processo</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <div class="top-actions">
     <button class="theme" type="button" aria-label="Alternar tema claro e escuro">
-      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
-      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
     </button>
+    <a class="pill small hide-sm" href="#contato"><span>Orçamento</span></a>
+    <button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
   </div>
 </header>
 
-<main id="inicio">
+<div class="menu" aria-hidden="true">
+  <nav aria-label="Menu">
+    <a href="#conceito"><i>01</i>Conceito</a>
+    <a href="#servicos"><i>02</i>Serviços</a>
+    <a href="#projetos"><i>03</i>Projetos</a>
+    <a href="#processo"><i>04</i>Processo</a>
+    <a href="#contato"><i>05</i>Contato</a>
+  </nav>
+</div>
+
+<main id="topo">
+
   <section class="hero">
-    <svg class="bgspiral" aria-hidden="true"><use href="#golden"/></svg>
-    <div class="wrap">
-      <svg class="emblem draw" viewBox="-1 -1 163.8 102" role="img" aria-label="Emblema: retângulo áureo com espiral"><g fill="none">
-        <rect x="0" y="0" width="161.8" height="100" stroke-width="1" pathLength="1"/>
-        <path d="M100 0V100M100 61.8H161.8M123.6 61.8V100M100 76.4H123.6M114.6 61.8V76.4M114.6 70.8H123.6" stroke-width=".7" pathLength="1"/>
-        <path class="sp" d="M0 100A100 100 0 0 1 100 0A61.8 61.8 0 0 1 161.8 61.8A38.2 38.2 0 0 1 123.6 100A23.6 23.6 0 0 1 100 76.4A14.6 14.6 0 0 1 114.6 61.8A9 9 0 0 1 123.6 70.8" stroke-width="1.8" pathLength="1"/></g></svg>
-      <h1 class="intro i2">Zetto’s</h1>
-      <div class="studio intro i3">STUDIO</div>
-      <div class="rule intro i4"></div>
-      <div class="tag intro i4">ARQUITETURA &amp; ENGENHARIA</div>
-      <p class="lead intro i5">Projetos pensados em proporção: do primeiro traço à obra entregue, com rigor técnico e cuidado de autor.</p>
-      <div class="btns intro i6">
-        <a class="btn solid" href="#contato"><span>Solicitar orçamento</span><svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
-        <a class="btn" href="#servicos"><span>Ver serviços</span><svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
+    <div class="hero-art" aria-hidden="true">
+      <svg class="house" viewBox="0 0 900 460" fill="none">
+        <g class="ln">
+          <path d="M0 400H900" pathLength="1"/>
+          <path d="M150 400V200H520V400" pathLength="1"/>
+          <path d="M330 200V96H760V226H520" pathLength="1"/>
+          <path d="M310 92H780" pathLength="1"/>
+          <path d="M180 230H320V400M180 230V400M226 230V400M273 230V400M180 300H320" pathLength="1"/>
+          <path d="M380 260H470V400M380 260V400M425 260V400" pathLength="1"/>
+          <path d="M360 126V200M392 126V200M424 126V200M456 126V200M488 126V200M520 126V200M552 126V226M584 126V226M616 126V226M648 126V226M680 126V226M712 126V226M744 126V226" pathLength="1" class="thin"/>
+          <path d="M330 126H760" pathLength="1" class="thin"/>
+          <path d="M560 400V320H700V400M590 320V292H670V320" pathLength="1" class="thin"/>
+          <circle cx="820" cy="300" r="60" pathLength="1" class="thin"/><path d="M820 360V400" pathLength="1" class="thin"/>
+          <circle cx="90" cy="330" r="42" pathLength="1" class="thin"/><path d="M90 372V400" pathLength="1" class="thin"/>
+        </g>
+      </svg>
+      <svg class="hero-spiral" viewBox="-1 -1 163.8 102"><use href="#golden"/></svg>
+      <div class="hero-glow"></div>
+    </div>
+    <div class="hero-content">
+      <span class="eyebrow h-in" style="--i:0"><span class="dot"></span>Arquitetura &amp; Engenharia</span>
+      <h1 class="hero-title"><span class="h-in" style="--i:1">Zetto’s</span></h1>
+      <p class="hero-sub h-in" style="--i:2"><em>Studio</em> · Ponta Grossa</p>
+    </div>
+    <div class="hero-side h-in" style="--i:3">
+      <p>Projetos pensados em proporção: do primeiro traço à obra entregue, com rigor técnico e cuidado de autor.</p>
+      <div class="row">
+        <a class="pill" href="#contato"><span>Solicitar orçamento</span><svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></a>
+        <a class="link" href="#servicos">Ver serviços <svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></a>
       </div>
+    </div>
+    <div class="hero-bar h-in" style="--i:4">
+      <span>Projeto</span><span>Regularização</span><span>Aprovação</span><span>Obra</span>
+      <span class="scroll-cue">Role <i></i></span>
     </div>
   </section>
 
-  <section class="block about" id="sobre">
-    <div class="wrap">
-      <div class="head reveal"><span class="num">01</span><h2>Sobre o estúdio</h2></div>
-      <div class="cols">
-        <div class="text reveal">
-          <p class="big">O Zetto’s Studio nasce do encontro de duas gerações da família Tozetto: a arquitetura e a engenharia civil, trabalhando lado a lado.</p>
-          <p>O nome vem daí. “Zetto’s” são os Tozetto: quem desenha e quem constrói, no mesmo projeto. Essa união permite olhar cada obra por inteiro, da ideia ao detalhe técnico, da aprovação na prefeitura ao canteiro.</p>
-          <p>Nossa assinatura é a proporção. O emblema do estúdio é o retângulo áureo, a razão que há séculos organiza a boa arquitetura, e ela orienta também a forma como trabalhamos: com equilíbrio, clareza e precisão.</p>
+  <section class="sec inv concept" id="conceito">
+    <div class="wrap grid2">
+      <div>
+        <span class="kicker rv">01 · Conceito</span>
+        <h2 class="display rv"><span class="mask"><span>Projetar</span></span> <span class="mask"><span><em>em proporção.</em></span></span></h2>
+      </div>
+      <div class="concept-txt">
+        <p class="rv">O Zetto’s Studio nasce do encontro de duas gerações da família Tozetto: a arquitetura e a engenharia civil, trabalhando lado a lado.</p>
+        <p class="rv">O nome vem daí. “Zetto’s” são os Tozetto: quem desenha e quem constrói, no mesmo projeto. Essa união permite olhar cada obra por inteiro, da ideia ao detalhe técnico, da aprovação ao canteiro.</p>
+        <a class="link rv" href="#processo">Como trabalhamos <svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></a>
+      </div>
+    </div>
+    <div class="wrap stats">
+      <div class="stat rv"><span class="big">2</span><span class="lbl">disciplinas<br>no mesmo time</span></div>
+      <div class="stat rv"><span class="big">1:φ</span><span class="lbl">a proporção que<br>assina a marca</span></div>
+      <div class="stat rv"><span class="big">100%</span><span class="lbl">do processo,<br>da ideia à obra</span></div>
+    </div>
+  </section>
+
+  <section class="expand" aria-label="Manifesto">
+    <div class="expand-sticky">
+      <div class="expand-card">
+        <svg class="expand-spiral" viewBox="-1 -1 163.8 102" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#golden"/></svg>
+        <div class="expand-grain"></div>
+        <div class="expand-txt">
+          <h2 class="display light">Cada traço<br><em>com intenção.</em></h2>
+          <span class="kicker">O retângulo áureo, a razão que há séculos organiza a boa arquitetura, é a nossa assinatura.</span>
         </div>
-        <div class="facts reveal">
-          <div><span class="label">Base</span><strong>Ponta Grossa · PR</strong></div>
-          <div><span class="label">Disciplinas</span><strong>Arquitetura e Engenharia Civil</strong></div>
-          <div><span class="label">Atuação</span><strong>Projeto, regularização e obra</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec services" id="servicos">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker rv">02 · Serviços</span>
+        <h2 class="display rv"><span class="mask"><span>O que fazemos</span></span> <span class="mask"><span><em>por inteiro.</em></span></span></h2>
+      </div>
+      <div class="tabs rv" role="tablist" aria-label="Serviços">
+        <button role="tab" aria-selected="true" aria-controls="t1" id="b1">Projeto</button>
+        <button role="tab" aria-selected="false" aria-controls="t2" id="b2" tabindex="-1">Regularização</button>
+        <button role="tab" aria-selected="false" aria-controls="t3" id="b3" tabindex="-1">Aprovação</button>
+        <button role="tab" aria-selected="false" aria-controls="t4" id="b4" tabindex="-1">Obra</button>
+        <span class="tab-ink" aria-hidden="true"></span>
+      </div>
+      <div class="panels">
+        <div class="panel active" role="tabpanel" id="t1" aria-labelledby="b1">
+          <div class="p-txt"><span class="p-num">01</span><h3>Projeto arquitetônico</h3><p>Do estudo preliminar ao projeto legal e executivo: plantas, cortes, fachadas, cobertura e detalhes, com pranchas organizadas e claras.</p>
+            <ul><li>Estudo preliminar e anteprojeto</li><li>Projeto legal para prefeitura</li><li>Projeto executivo e detalhamento</li></ul></div>
+          <svg class="p-art" viewBox="0 0 400 300" fill="none" aria-hidden="true"><g class="ln"><path d="M40 40H360V260H40Z" pathLength="1"/><path d="M200 40V160H360M40 150H140V260M140 150H200V260M260 160V260" pathLength="1"/><path d="M140 205A40 40 0 0 1 180 165M260 210A35 35 0 0 0 225 175" pathLength="1" class="thin"/><path d="M70 40V48M110 40V48M240 260V252M300 40V48" pathLength="1" class="thin"/></g></svg>
+        </div>
+        <div class="panel" role="tabpanel" id="t2" aria-labelledby="b2" hidden>
+          <div class="p-txt"><span class="p-num">02</span><h3>Regularização e As Built</h3><p>Levantamento do imóvel existente e projeto conforme construído, para regularizar a edificação junto aos órgãos.</p>
+            <ul><li>Levantamento in loco</li><li>Projeto As Built</li><li>Adequação à legislação</li></ul></div>
+          <svg class="p-art" viewBox="0 0 400 300" fill="none" aria-hidden="true"><g class="ln"><path d="M60 250V110L200 40L340 110V250Z" pathLength="1"/><path d="M60 270H340M60 262V278M340 262V278M200 262V278" pathLength="1" class="thin"/><path d="M110 250V170H170V250M230 150H300V210H230Z" pathLength="1"/><path d="M30 250V110M22 250H38M22 110H38" pathLength="1" class="thin"/></g></svg>
+        </div>
+        <div class="panel" role="tabpanel" id="t3" aria-labelledby="b3" hidden>
+          <div class="p-txt"><span class="p-num">03</span><h3>Aprovação e responsabilidade técnica</h3><p>Tramitação de alvará e Habite-se junto à prefeitura, com ART e RRT e acompanhamento profissional em cada etapa.</p>
+            <ul><li>Alvará de construção</li><li>Habite-se</li><li>ART e RRT</li></ul></div>
+          <svg class="p-art" viewBox="0 0 400 300" fill="none" aria-hidden="true"><g class="ln"><path d="M110 30H260L300 70V270H110Z" pathLength="1"/><path d="M260 30V70H300" pathLength="1" class="thin"/><path d="M140 110H270M140 140H270M140 170H230" pathLength="1" class="thin"/><circle cx="240" cy="225" r="32" pathLength="1"/><path d="M224 225L236 237L258 213" pathLength="1"/></g></svg>
+        </div>
+        <div class="panel" role="tabpanel" id="t4" aria-labelledby="b4" hidden>
+          <div class="p-txt"><span class="p-num">04</span><h3>Execução e acompanhamento</h3><p>Planejamento e acompanhamento da obra, para que o construído seja fiel ao projetado, com a engenharia junto do início ao fim.</p>
+            <ul><li>Planejamento e cronograma</li><li>Acompanhamento técnico</li><li>Entrega e documentação</li></ul></div>
+          <svg class="p-art" viewBox="0 0 400 300" fill="none" aria-hidden="true"><g class="ln"><path d="M40 260H360" pathLength="1"/><path d="M80 260V120H230V260M80 190H230M155 120V260" pathLength="1"/><path d="M290 260V40M290 40H200M290 60L320 40V260M250 40V80" pathLength="1" class="thin"/><path d="M250 80V100H262" pathLength="1" class="thin"/></g></svg>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="block" id="servicos">
-    <div class="wrap">
-      <div class="head reveal"><span class="num">02</span><h2>Serviços</h2></div>
-      <div class="services">
-        <article class="svc reveal"><span class="n">01</span><h3>Projeto arquitetônico</h3><p>Do estudo preliminar ao projeto legal e executivo, com plantas, cortes, fachadas e detalhes.</p></article>
-        <article class="svc reveal"><span class="n">02</span><h3>Regularização e As Built</h3><p>Levantamento do imóvel existente e projeto conforme construído para regularizar a edificação.</p></article>
-        <article class="svc reveal"><span class="n">03</span><h3>Aprovação e licenças</h3><p>Tramitação de alvará de construção e Habite-se junto à prefeitura e aos órgãos competentes.</p></article>
-        <article class="svc reveal"><span class="n">04</span><h3>Responsabilidade técnica</h3><p>Emissão de ART e RRT, com acompanhamento profissional em cada etapa.</p></article>
-        <article class="svc reveal"><span class="n">05</span><h3>Execução e acompanhamento</h3><p>Planejamento e acompanhamento da obra, para que o construído seja fiel ao projetado.</p></article>
-        <article class="svc reveal"><span class="n">06</span><h3>Levantamento in loco</h3><p>Medição e registro do imóvel no local, base segura para qualquer projeto ou reforma.</p></article>
+  <section class="hscroll" id="projetos">
+    <div class="hs-sticky">
+      <div class="wrap hs-head">
+        <div><span class="kicker">03 · Projetos</span><h2 class="display">Portfólio <em>em construção.</em></h2></div>
+        <p class="muted">Em breve, os primeiros projetos do estúdio publicados aqui.</p>
       </div>
+      <div class="hs-track">
+        <article class="card c1"><div class="card-art"><svg viewBox="-1 -1 163.8 102" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#golden"/></svg></div><div class="card-cap"><span class="kicker">Projeto 01</span><h3>Em breve</h3></div></article>
+        <article class="card c2"><div class="card-art"><svg viewBox="-1 -1 163.8 102" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#golden"/></svg></div><div class="card-cap"><span class="kicker">Projeto 02</span><h3>Em breve</h3></div></article>
+        <article class="card c3"><div class="card-art"><svg viewBox="-1 -1 163.8 102" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#golden"/></svg></div><div class="card-cap"><span class="kicker">Projeto 03</span><h3>Em breve</h3></div></article>
+        <article class="card c4"><div class="card-art"><svg viewBox="-1 -1 163.8 102" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#golden"/></svg></div><div class="card-cap"><span class="kicker">Projeto 04</span><h3>Em breve</h3></div></article>
+        <article class="card c5"><div class="card-art"><svg viewBox="-1 -1 163.8 102" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#golden"/></svg></div><div class="card-cap"><span class="kicker">Projeto 05</span><h3>Em breve</h3></div></article>
+      </div>
+      <div class="wrap hs-foot"><span class="hs-count">01 / 05</span><span class="hs-bar"><i></i></span></div>
     </div>
   </section>
 
-  <section class="block" id="projetos">
+  <section class="sec inv process" id="processo">
     <div class="wrap">
-      <div class="head reveal"><span class="num">03</span><h2>Projetos</h2></div>
-      <div class="projects">
-        <figure class="proj a reveal"><svg aria-hidden="true" preserveAspectRatio="xMidYMid slice"><use href="#golden"/></svg><figcaption class="cap"><span class="label">Projeto 01</span><strong>Em breve</strong></figcaption></figure>
-        <figure class="proj b reveal"><svg aria-hidden="true" preserveAspectRatio="xMidYMid slice"><use href="#golden"/></svg><figcaption class="cap"><span class="label">Projeto 02</span><strong>Em breve</strong></figcaption></figure>
-        <figure class="proj c reveal"><svg aria-hidden="true" preserveAspectRatio="xMidYMid slice"><use href="#golden"/></svg><figcaption class="cap"><span class="label">Projeto 03</span><strong>Em breve</strong></figcaption></figure>
-        <figure class="proj d reveal"><svg aria-hidden="true" preserveAspectRatio="xMidYMid slice"><use href="#golden"/></svg><figcaption class="cap"><span class="label">Projeto 04</span><strong>Em breve</strong></figcaption></figure>
+      <div class="sec-head">
+        <span class="kicker rv">04 · Processo</span>
+        <h2 class="display rv"><span class="mask"><span>Do primeiro café</span></span> <span class="mask"><span><em>à entrega das chaves.</em></span></span></h2>
       </div>
-      <p class="note reveal">Portfólio em construção. Novos projetos serão publicados aqui.</p>
+      <ol class="steps">
+        <li class="step rv"><span class="s-num">01</span><div><h3>Conversa e visita</h3><p>Entendemos o que você precisa e conhecemos o imóvel ou o terreno.</p></div></li>
+        <li class="step rv"><span class="s-num">02</span><div><h3>Proposta</h3><p>Escopo, prazos e investimento claros, por escrito, antes de começar.</p></div></li>
+        <li class="step rv"><span class="s-num">03</span><div><h3>Projeto</h3><p>Desenvolvimento técnico com revisões até a versão aprovada por você.</p></div></li>
+        <li class="step rv"><span class="s-num">04</span><div><h3>Aprovação e obra</h3><p>Protocolo nos órgãos, responsabilidade técnica e acompanhamento.</p></div></li>
+      </ol>
     </div>
   </section>
 
-  <section class="block" id="processo">
+  <section class="sec contact" id="contato">
     <div class="wrap">
-      <div class="head reveal"><span class="num">04</span><h2>Como trabalhamos</h2></div>
-      <div class="process">
-        <div class="step reveal"><span class="label">Etapa 01</span><h3>Conversa e visita</h3><p>Entendemos o que você precisa e conhecemos o imóvel ou o terreno.</p></div>
-        <div class="step reveal"><span class="label">Etapa 02</span><h3>Proposta</h3><p>Escopo, prazos e investimento claros, por escrito, antes de começar.</p></div>
-        <div class="step reveal"><span class="label">Etapa 03</span><h3>Projeto</h3><p>Desenvolvimento técnico com revisões até a versão aprovada por você.</p></div>
-        <div class="step reveal"><span class="label">Etapa 04</span><h3>Aprovação e obra</h3><p>Protocolo nos órgãos, responsabilidade técnica e acompanhamento.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="block contact" id="contato">
-    <div class="wrap">
-      <div class="head reveal"><span class="num">05</span><h2>Contato</h2></div>
-      <div class="cols">
-        <div class="call reveal"><p>Vamos conversar sobre o seu projeto. Conte o que você precisa e retornamos com uma proposta.</p></div>
-        <div class="list reveal">
-          <a href="https://wa.me/550000000000" target="_blank" rel="noopener"><span class="label">WhatsApp</span><span>[(42) 00000-0000]</span></a>
-          <a href="mailto:contato@exemplo.com"><span class="label">E-mail</span><span>[contato@seudominio.com]</span></a>
-          <a href="https://instagram.com/" target="_blank" rel="noopener"><span class="label">Instagram</span><span>[@zettos.studio]</span></a>
-          <div><span class="label">Local</span><span>Ponta Grossa · PR</span></div>
+      <span class="kicker rv">05 · Contato</span>
+      <h2 class="display xl rv"><span class="mask"><span>Vamos conversar</span></span> <span class="mask"><span><em>sobre o seu projeto.</em></span></span></h2>
+      <div class="contact-grid">
+        <a class="pill big rv" href="https://wa.me/550000000000" target="_blank" rel="noopener"><span>Falar no WhatsApp</span><svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></a>
+        <div class="clist rv">
+          <a href="https://wa.me/550000000000" target="_blank" rel="noopener"><span class="kicker">WhatsApp</span><span>[(42) 00000-0000]</span></a>
+          <a href="mailto:contato@exemplo.com"><span class="kicker">E-mail</span><span>[contato@seudominio.com]</span></a>
+          <a href="https://instagram.com/" target="_blank" rel="noopener"><span class="kicker">Instagram</span><span>[@zettos.studio]</span></a>
+          <div><span class="kicker">Local</span><span>Ponta Grossa · PR</span></div>
         </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <div><div class="mark">Zetto’s</div><div class="label" style="margin-top:6px">Studio · Arquitetura &amp; Engenharia</div></div>
-    <div>© <span id="ano">2026</span> Zetto’s Studio. Todos os direitos reservados.</div>
+<footer class="foot">
+  <div class="wrap foot-row">
+    <div><span class="kicker">Zetto’s Studio</span><p class="muted">Arquitetura &amp; Engenharia<br>Ponta Grossa · PR</p></div>
+    <nav class="foot-nav" aria-label="Rodapé"><a href="#conceito">Conceito</a><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#contato">Contato</a></nav>
+    <a class="link" href="#topo">Voltar ao topo <svg class="arr up" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4"/></svg></a>
   </div>
+  <div class="wrap foot-legal muted">© <span id="ano">2026</span> Zetto’s Studio. Todos os direitos reservados.</div>
+  <div class="giant" aria-hidden="true">Zetto’s</div>
 </footer>
 
+<script src="assets/lenis.min.js"></script>
 <script src="assets/script.js"></script>
 </body>
 </html>
