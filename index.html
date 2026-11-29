@@ -26,6 +26,7 @@
   </symbol>
 </svg>
 
+<div class="progress" aria-hidden="true"></div>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#inicio" aria-label="Zetto’s Studio, início">
@@ -49,15 +50,18 @@
   <section class="hero">
     <svg class="bgspiral" aria-hidden="true"><use href="#golden"/></svg>
     <div class="wrap">
-      <svg class="emblem" viewBox="-1 -1 163.8 102" role="img" aria-label="Emblema: retângulo áureo com espiral"><use href="#golden"/></svg>
-      <h1>Zetto’s</h1>
-      <div class="studio">STUDIO</div>
-      <div class="rule"></div>
-      <div class="tag">ARQUITETURA &amp; ENGENHARIA</div>
-      <p class="lead">Projetos pensados em proporção: do primeiro traço à obra entregue, com rigor técnico e cuidado de autor.</p>
-      <div class="btns">
-        <a class="btn solid" href="#contato">Solicitar orçamento</a>
-        <a class="btn" href="#servicos">Ver serviços</a>
+      <svg class="emblem draw" viewBox="-1 -1 163.8 102" role="img" aria-label="Emblema: retângulo áureo com espiral"><g fill="none">
+        <rect x="0" y="0" width="161.8" height="100" stroke-width="1" pathLength="1"/>
+        <path d="M100 0V100M100 61.8H161.8M123.6 61.8V100M100 76.4H123.6M114.6 61.8V76.4M114.6 70.8H123.6" stroke-width=".7" pathLength="1"/>
+        <path class="sp" d="M0 100A100 100 0 0 1 100 0A61.8 61.8 0 0 1 161.8 61.8A38.2 38.2 0 0 1 123.6 100A23.6 23.6 0 0 1 100 76.4A14.6 14.6 0 0 1 114.6 61.8A9 9 0 0 1 123.6 70.8" stroke-width="1.8" pathLength="1"/></g></svg>
+      <h1 class="intro i2">Zetto’s</h1>
+      <div class="studio intro i3">STUDIO</div>
+      <div class="rule intro i4"></div>
+      <div class="tag intro i4">ARQUITETURA &amp; ENGENHARIA</div>
+      <p class="lead intro i5">Projetos pensados em proporção: do primeiro traço à obra entregue, com rigor técnico e cuidado de autor.</p>
+      <div class="btns intro i6">
+        <a class="btn solid" href="#contato"><span>Solicitar orçamento</span><svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
+        <a class="btn" href="#servicos"><span>Ver serviços</span><svg class="arr" viewBox="0 0 20 10" aria-hidden="true"><path d="M0 5h18M14 1l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></a>
       </div>
     </div>
   </section>
@@ -83,13 +87,13 @@
   <section class="block" id="servicos">
     <div class="wrap">
       <div class="head reveal"><span class="num">02</span><h2>Serviços</h2></div>
-      <div class="services reveal">
-        <article class="svc"><span class="n">01</span><h3>Projeto arquitetônico</h3><p>Do estudo preliminar ao projeto legal e executivo, com plantas, cortes, fachadas e detalhes.</p></article>
-        <article class="svc"><span class="n">02</span><h3>Regularização e As Built</h3><p>Levantamento do imóvel existente e projeto conforme construído para regularizar a edificação.</p></article>
-        <article class="svc"><span class="n">03</span><h3>Aprovação e licenças</h3><p>Tramitação de alvará de construção e Habite-se junto à prefeitura e aos órgãos competentes.</p></article>
-        <article class="svc"><span class="n">04</span><h3>Responsabilidade técnica</h3><p>Emissão de ART e RRT, com acompanhamento profissional em cada etapa.</p></article>
-        <article class="svc"><span class="n">05</span><h3>Execução e acompanhamento</h3><p>Planejamento e acompanhamento da obra, para que o construído seja fiel ao projetado.</p></article>
-        <article class="svc"><span class="n">06</span><h3>Levantamento in loco</h3><p>Medição e registro do imóvel no local, base segura para qualquer projeto ou reforma.</p></article>
+      <div class="services">
+        <article class="svc reveal"><span class="n">01</span><h3>Projeto arquitetônico</h3><p>Do estudo preliminar ao projeto legal e executivo, com plantas, cortes, fachadas e detalhes.</p></article>
+        <article class="svc reveal"><span class="n">02</span><h3>Regularização e As Built</h3><p>Levantamento do imóvel existente e projeto conforme construído para regularizar a edificação.</p></article>
+        <article class="svc reveal"><span class="n">03</span><h3>Aprovação e licenças</h3><p>Tramitação de alvará de construção e Habite-se junto à prefeitura e aos órgãos competentes.</p></article>
+        <article class="svc reveal"><span class="n">04</span><h3>Responsabilidade técnica</h3><p>Emissão de ART e RRT, com acompanhamento profissional em cada etapa.</p></article>
+        <article class="svc reveal"><span class="n">05</span><h3>Execução e acompanhamento</h3><p>Planejamento e acompanhamento da obra, para que o construído seja fiel ao projetado.</p></article>
+        <article class="svc reveal"><span class="n">06</span><h3>Levantamento in loco</h3><p>Medição e registro do imóvel no local, base segura para qualquer projeto ou reforma.</p></article>
       </div>
     </div>
   </section>
@@ -110,11 +114,11 @@
   <section class="block" id="processo">
     <div class="wrap">
       <div class="head reveal"><span class="num">04</span><h2>Como trabalhamos</h2></div>
-      <div class="process reveal">
-        <div class="step"><span class="label">Etapa 01</span><h3>Conversa e visita</h3><p>Entendemos o que você precisa e conhecemos o imóvel ou o terreno.</p></div>
-        <div class="step"><span class="label">Etapa 02</span><h3>Proposta</h3><p>Escopo, prazos e investimento claros, por escrito, antes de começar.</p></div>
-        <div class="step"><span class="label">Etapa 03</span><h3>Projeto</h3><p>Desenvolvimento técnico com revisões até a versão aprovada por você.</p></div>
-        <div class="step"><span class="label">Etapa 04</span><h3>Aprovação e obra</h3><p>Protocolo nos órgãos, responsabilidade técnica e acompanhamento.</p></div>
+      <div class="process">
+        <div class="step reveal"><span class="label">Etapa 01</span><h3>Conversa e visita</h3><p>Entendemos o que você precisa e conhecemos o imóvel ou o terreno.</p></div>
+        <div class="step reveal"><span class="label">Etapa 02</span><h3>Proposta</h3><p>Escopo, prazos e investimento claros, por escrito, antes de começar.</p></div>
+        <div class="step reveal"><span class="label">Etapa 03</span><h3>Projeto</h3><p>Desenvolvimento técnico com revisões até a versão aprovada por você.</p></div>
+        <div class="step reveal"><span class="label">Etapa 04</span><h3>Aprovação e obra</h3><p>Protocolo nos órgãos, responsabilidade técnica e acompanhamento.</p></div>
       </div>
     </div>
   </section>

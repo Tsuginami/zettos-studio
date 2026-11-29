@@ -111,3 +111,103 @@ footer .mark{font-family:var(--script);font-size:44px;line-height:1;color:var(--
   .theme{margin-left:auto}
 }
 @media (max-width:520px){.process{grid-template-columns:1fr}.nav a{letter-spacing:.14em}}
+
+/* ================= MOTION ================= */
+:root{--ease:cubic-bezier(.22,1,.36,1);--ease-io:cubic-bezier(.65,0,.35,1)}
+body{transition:background-color .6s var(--ease),color .6s var(--ease)}
+
+/* scroll progress */
+.progress{position:fixed;left:0;top:0;height:2px;width:100%;background:var(--accent);transform-origin:0 50%;transform:scaleX(0);z-index:40;pointer-events:none}
+
+/* header shrinks on scroll */
+.top{transition:background-color .5s var(--ease),border-color .5s var(--ease)}
+.top .wrap{transition:min-height .5s var(--ease)}
+.top.scrolled .wrap{min-height:58px}
+.brand .name{transition:font-size .5s var(--ease)}
+.top.scrolled .brand .name{font-size:28px}
+
+/* nav underline */
+.nav a{position:relative}
+.nav a::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .55s var(--ease)}
+.nav a:hover::after,.nav a:focus-visible::after,.nav a.active::after{transform:scaleX(1);transform-origin:left}
+.nav a{transition:color .4s var(--ease)}
+.nav a.active{color:var(--ink)}
+
+/* theme button */
+.theme{transition:border-color .4s var(--ease),transform .6s var(--ease)}
+.theme:hover{transform:rotate(-18deg)}
+.theme svg{transition:transform .7s var(--ease),opacity .4s}
+
+/* buttons: fill sweep + arrow */
+.btn{position:relative;overflow:hidden;isolation:isolate;gap:12px;transition:color .55s var(--ease),border-color .55s var(--ease)}
+.btn::before{content:"";position:absolute;inset:0;background:var(--ink);transform:translateY(101%);transition:transform .6s var(--ease);z-index:-1}
+.btn.solid::before{background:var(--ink)}
+.btn:hover{background:transparent;color:var(--bg);border-color:var(--ink)}
+.btn.solid:hover{background:var(--accent)}
+.btn:hover::before,.btn:focus-visible::before{transform:translateY(0)}
+.btn .arr{width:18px;height:9px;transform:translateX(-4px);opacity:.0;transition:transform .55s var(--ease),opacity .4s var(--ease);margin-right:-6px}
+.btn:hover .arr,.btn:focus-visible .arr{transform:translateX(2px);opacity:1}
+.btn{will-change:transform}
+
+/* hero intro */
+.emblem.draw rect,.emblem.draw path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.6s var(--ease-io) forwards}
+.emblem.draw path{animation-delay:.25s}
+.emblem.draw .sp{animation-duration:2.2s;animation-delay:.45s}
+@keyframes draw{to{stroke-dashoffset:0}}
+.intro{opacity:0;animation:rise 1.4s var(--ease) forwards}
+.i2{animation-delay:.9s;animation-name:inkin}
+.i3{animation-delay:1.25s;animation-name:track}
+.i4{animation-delay:1.45s}
+.i5{animation-delay:1.65s}
+.i6{animation-delay:1.85s}
+.rule.intro{animation-name:line}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes inkin{from{opacity:0;filter:blur(10px);transform:translateY(10px) scale(.985)}to{opacity:1;filter:blur(0);transform:none}}
+@keyframes track{from{opacity:0;letter-spacing:1.1em}to{opacity:1;letter-spacing:.62em}}
+@keyframes line{from{opacity:1;transform:scaleX(0)}to{opacity:1;transform:scaleX(1)}}
+.hero .bgspiral{transition:transform .2s linear;will-change:transform}
+
+/* reveals: refined + stagger */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease);transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+.head h2{clip-path:inset(0 0 100% 0);transform:translateY(30%);transition:clip-path 1.2s var(--ease),transform 1.2s var(--ease)}
+.head.in h2{clip-path:inset(0 0 -10% 0);transform:none}
+.head .num{opacity:0;transition:opacity 1s var(--ease) .3s}
+.head.in .num{opacity:1}
+.facts div,.contact .list a,.contact .list div{transition:padding-left .5s var(--ease),border-color .5s var(--ease)}
+.contact .list a:hover{padding-left:10px;border-color:var(--accent)}
+.contact .list span:last-child{transition:color .4s var(--ease)}
+
+/* service cards */
+.svc{position:relative;transition:background-color .6s var(--ease)}
+.svc::after{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .8s var(--ease)}
+.svc:hover::after{transform:scaleX(1)}
+.svc h3{transition:transform .6s var(--ease)}
+.svc:hover h3{transform:translateX(6px)}
+.svc .n{display:inline-block;transition:transform .6s var(--ease)}
+.svc:hover .n{transform:translateY(-3px)}
+
+/* project cards */
+.proj svg{transition:transform 1.6s var(--ease),opacity .8s var(--ease)}
+.proj:hover svg{transform:scale(1.08) rotate(-1.5deg)}
+.proj .cap{transition:transform .8s var(--ease)}
+.proj:hover .cap{transform:translateY(-6px)}
+.proj::after{content:"";position:absolute;inset:0;border:1px solid var(--accent);opacity:0;transition:opacity .8s var(--ease)}
+.proj:hover::after{opacity:1}
+
+/* steps */
+.step{position:relative;border-top-color:transparent}
+.step::before{content:"";position:absolute;left:0;top:-1px;height:1px;width:100%;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform 1.2s var(--ease);transition-delay:calc(var(--d,0s) + .2s)}
+.step.in::before{transform:scaleX(1)}
+
+/* view-transition theme swap */
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-new(root){z-index:2}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .intro,.reveal,.head .num{opacity:1!important;transform:none!important;filter:none!important}
+  .head h2{clip-path:none;transform:none}
+  .emblem.draw rect,.emblem.draw path{stroke-dashoffset:0}
+  .step::before{transform:scaleX(1)}
+}
