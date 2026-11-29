@@ -98,7 +98,6 @@ footer .mark{font-family:var(--script);font-size:44px;line-height:1;color:var(--
 
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease}
 .reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
 @media (max-width:900px){
   .services{grid-template-columns:1fr}
@@ -204,10 +203,3 @@ body{transition:background-color .6s var(--ease),color .6s var(--ease)}
 ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
 ::view-transition-new(root){z-index:2}
 
-@media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .intro,.reveal,.head .num{opacity:1!important;transform:none!important;filter:none!important}
-  .head h2{clip-path:none;transform:none}
-  .emblem.draw rect,.emblem.draw path{stroke-dashoffset:0}
-  .step::before{transform:scaleX(1)}
-}

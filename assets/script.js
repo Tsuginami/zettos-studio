@@ -1,6 +1,6 @@
 (function () {
   var root = document.documentElement;
-  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var reduce = false; /* anima sempre, independente da preferência do sistema */
   var btn = document.querySelector(".theme");
   var meta = document.querySelector('meta[name="theme-color"]');
 
